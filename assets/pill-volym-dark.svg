@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="38" viewBox="0 0 124 38" fill="none">
+  <rect x="0.5" y="0.5" width="123" height="37" rx="19" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <g transform="translate(15, 11)" stroke="#F5F5F7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="8" cy="8" r="6.5"/><path d="M1.8 8h12.4M8 1.5a9.5 9.5 0 0 1 0 13M8 1.5a9.5 9.5 0 0 0 0 13"/>
+  </g>
+  <text x="41" y="23" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#F5F5F7">volym.live</text>
+</svg>

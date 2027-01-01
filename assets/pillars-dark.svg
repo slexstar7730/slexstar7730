@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" fill="none">
+  
+    <defs>
+      <linearGradient id="pil-bg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#17191F"/>
+        <stop offset="100%" stop-color="#111317"/>
+      </linearGradient>
+      <linearGradient id="pil-rim" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.17)"/>
+        <stop offset="100%" stop-color="rgba(255,255,255,0.04)"/>
+      </linearGradient>
+      <radialGradient id="pil-sheen" cx="18%" cy="0%" r="72%">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.045)"/>
+        <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+      </radialGradient>
+    </defs>
+  
+  
+        <g transform="translate(0, 0)">
+          <rect x="0.5" y="0.5" width="269" height="167" rx="20" fill="url(#pil-bg)" stroke="url(#pil-rim)" stroke-width="1"/>
+          <rect x="22" y="22" width="34" height="34" rx="10" fill="#22252E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+          <g transform="translate(27, 27)" stroke="#F5F5F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <rect x="4" y="5" width="16" height="5" rx="1.5"/><rect x="4" y="14" width="16" height="5" rx="1.5"/><circle cx="8" cy="7.5" r="0.8" fill="#F5F5F7"/><circle cx="8" cy="16.5" r="0.8" fill="#F5F5F7"/>
+          </g>
+          <text x="22" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.3" fill="#F5F5F7">Backend Architecture</text>
+          <text x="22" y="104" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">Ölçeklenebilir sunucu servisleri,</text>
+          <text x="22" y="122" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">Cloudflare Workers ve düşük</text>
+          <text x="22" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">gecikmeli veri işleme katmanları.</text>
+        </g>
+      
+        <g transform="translate(285, 0)">
+          <rect x="0.5" y="0.5" width="269" height="167" rx="20" fill="url(#pil-bg)" stroke="url(#pil-rim)" stroke-width="1"/>
+          <rect x="22" y="22" width="34" height="34" rx="10" fill="#22252E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+          <g transform="translate(27, 27)" stroke="#F5F5F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v12c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8V6"/><path d="M5 12c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8"/>
+          </g>
+          <text x="22" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.3" fill="#F5F5F7">Database Systems</text>
+          <text x="22" y="104" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">İlişkisel veritabanı tasarımı,</text>
+          <text x="22" y="122" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">Microsoft SQL Server (SSMS) ve</text>
+          <text x="22" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">T-SQL sorgu optimizasyonu.</text>
+        </g>
+      
+        <g transform="translate(570, 0)">
+          <rect x="0.5" y="0.5" width="269" height="167" rx="20" fill="url(#pil-bg)" stroke="url(#pil-rim)" stroke-width="1"/>
+          <rect x="22" y="22" width="34" height="34" rx="10" fill="#22252E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+          <g transform="translate(27, 27)" stroke="#F5F5F7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <path d="M12 21s7-3.5 7-9V6l-7-3-7 3v6c0 5.5 7 9 7 9z"/><polyline points="9.2 12.2 11.1 14.1 15 10.2"/>
+          </g>
+          <text x="22" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.3" fill="#F5F5F7">API &amp; Security</text>
+          <text x="22" y="104" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">Çoklu platform API akışları,</text>
+          <text x="22" y="122" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">SHA-256 Proof-of-Work ve</text>
+          <text x="22" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#A1A1AA">kriptografik uç nokta koruması.</text>
+        </g>
+      
+</svg>

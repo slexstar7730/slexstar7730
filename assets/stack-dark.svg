@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="174" viewBox="0 0 840 174" fill="none">
+  
+    <defs>
+      <linearGradient id="stk-bg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#17191F"/>
+        <stop offset="100%" stop-color="#111317"/>
+      </linearGradient>
+      <linearGradient id="stk-rim" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.17)"/>
+        <stop offset="100%" stop-color="rgba(255,255,255,0.04)"/>
+      </linearGradient>
+      <radialGradient id="stk-sheen" cx="18%" cy="0%" r="72%">
+        <stop offset="0%" stop-color="rgba(255,255,255,0.045)"/>
+        <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+      </radialGradient>
+    </defs>
+  
+  <rect x="0.5" y="0.5" width="839" height="173" rx="22" fill="url(#stk-bg)" stroke="url(#stk-rim)" stroke-width="1"/>
+  
+        <text x="30" y="43" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F5F5F7">Backend &amp; Data</text>
+        
+      <g>
+        <rect x="168" y="26" width="164" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="250" y="43" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Microsoft SQL Server</text>
+      </g>
+    
+      <g>
+        <rect x="340" y="26" width="52" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="366" y="43" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">SSMS</text>
+      </g>
+    
+      <g>
+        <rect x="400" y="26" width="59" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="429.5" y="43" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">T-SQL</text>
+      </g>
+    
+      <g>
+        <rect x="467" y="26" width="73" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="503.5" y="43" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Node.js</text>
+      </g>
+    
+      <g>
+        <rect x="548" y="26" width="80" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="588" y="43" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">REST API</text>
+      </g>
+    
+      <g>
+        <rect x="636" y="26" width="150" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="711" y="43" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Cloudflare Workers</text>
+      </g>
+    
+        <line x1="30" y1="64" x2="810" y2="64" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      
+        <text x="30" y="91" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F5F5F7">Languages</text>
+        
+      <g>
+        <rect x="168" y="74" width="94" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="215" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">TypeScript</text>
+      </g>
+    
+      <g>
+        <rect x="270" y="74" width="94" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="317" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">JavaScript</text>
+      </g>
+    
+      <g>
+        <rect x="372" y="74" width="59" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="401.5" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Swift</text>
+      </g>
+    
+      <g>
+        <rect x="439" y="74" width="45" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="461.5" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">C++</text>
+      </g>
+    
+        <line x1="30" y1="112" x2="810" y2="112" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+      
+        <text x="30" y="139" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#F5F5F7">Infrastructure</text>
+        
+      <g>
+        <rect x="168" y="122" width="94" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="215" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Cloudflare</text>
+      </g>
+    
+      <g>
+        <rect x="270" y="122" width="45" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="292.5" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Git</text>
+      </g>
+    
+      <g>
+        <rect x="323" y="122" width="66" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="356" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">GitHub</text>
+      </g>
+    
+      <g>
+        <rect x="397" y="122" width="185" height="26" rx="13" fill="#1F222A" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+        <text x="489.5" y="139" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Zero-Trust Cryptography</text>
+      </g>
+    
+        
+      
+</svg>
